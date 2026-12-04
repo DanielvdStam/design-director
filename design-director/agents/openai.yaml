@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Director"
+  short_description: "Principal UX/UI, design engineering and digital learning design"
+  default_prompt: "Audit, design or improve this digital product using evidence, current practices and actionable acceptance criteria."
